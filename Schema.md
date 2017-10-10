@@ -10,4 +10,5 @@ story {
     tags: [String],
     location: GeoJSON(),
     location_name: String    
+}
 ```
