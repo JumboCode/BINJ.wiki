@@ -8,7 +8,8 @@ story {
     published_date: Date(),
     blurb: String,
     tags: [String],
-    location: GeoJSON(),
-    location_name: String    
+    location_name: String,
+    type : String,
+    coordinates : [Number]
 }
 ```
