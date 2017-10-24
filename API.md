@@ -18,7 +18,7 @@ To view all the stories, send a `GET` request to `/stories/`.
 ### Viewing a specific story
 To view a specific story, send a `GET` request to `/stories/{id}` where `id` is the id of the story to be viewed.
 
-###Filter View
+### Filter View
 To get a filtered list of stories, send a `GET` request to `/stories/{filter}/{value}` where `{filter}` is the property to filter by and and `{value}` is the desired value that matches all stories in the returned list.
 
 
