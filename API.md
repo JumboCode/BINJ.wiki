@@ -21,7 +21,7 @@ To view a specific story, send a `GET` request to `/stories/{id}` where `id` is 
 ### Filter View
 To get a filtered list of stories, send a `GET` request to `/stories/{filter}/{value}` where `{filter}` is the property to filter by and and `{value}` is the desired value that matches all stories in the returned list.
 
-### Get Image URL From Story
+# Get Image URL From Story
 To get the main image from a binj story, send a `GET` request to `/imgurl` with the added query parameter url={binj_story_url}. This will return JSON with either the image's URL or an error message.
 
 For example: https://binj-map.herokuapp.com/imgurl?url=https://medium.com/binj-reports/we-came-we-saw-we-covered-a-fightsupremacy-composite-retrospect-941966fd60d4
