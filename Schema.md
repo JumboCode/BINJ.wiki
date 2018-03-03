@@ -9,7 +9,8 @@ story {
     blurb: String,
     tags: [String],
     location_name: String,
-    type : String,
+    type : [String],
+    icon : String,
     coordinates : [Number]
 }
 ```
