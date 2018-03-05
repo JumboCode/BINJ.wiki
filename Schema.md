@@ -8,6 +8,7 @@ story {
     published_date: Date(),
     blurb: String,
     tags: [String],
+    publication_name: String,
     location_name: String,
     type : [String],
     icon : String,
