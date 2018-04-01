@@ -13,13 +13,13 @@ There are also various javascript files that correspond to html files throughout
 ## Editing guide:
 Below is a list of things you might want to change and where to look to change them.
 * Institution name
- * [index.html](https://github.com/JumboCode/BINJ/blob/master/public/index.html), line 30
+  * [index.html](https://github.com/JumboCode/BINJ/blob/master/public/index.html), line 30
 * Institution logo
- * [index.html](https://github.com/JumboCode/BINJ/blob/master/public/index.html), line 27
+  * [index.html](https://github.com/JumboCode/BINJ/blob/master/public/index.html), line 27
 * Institution tagline
- * [index.html](https://github.com/JumboCode/BINJ/blob/master/public/index.html), line 33
+  * [index.html](https://github.com/JumboCode/BINJ/blob/master/public/index.html), line 33
 * Color/theme
- * [style.css](https://github.com/JumboCode/BINJ/blob/master/public/style.css), line 12 - this might be more complex than just changing that one line, though: I'd do a search of `#f3f694` (the original background color) throughout the whole app's codebase and change any instances of it to your new color. In fact, style.css as a whole is the best file to look in if you're looking to change the way the app looks.
+  * [style.css](https://github.com/JumboCode/BINJ/blob/master/public/style.css), line 12 - this might be more complex than just changing that one line, though: I'd do a search of `#f3f694` (the original background color) throughout the whole app's codebase and change any instances of it to your new color. In fact, style.css as a whole is the best file to look in if you're looking to change the way the app looks.
 * Favicon
- * [favicon.png](https://github.com/JumboCode/BINJ/blob/master/public/favicon.png)
+  * [favicon.png](https://github.com/JumboCode/BINJ/blob/master/public/favicon.png)
 * Username and password for an admin account
